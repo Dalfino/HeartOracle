@@ -1,7 +1,7 @@
-# TIER B — COPILOT HANDOFF (human/agent-executed, GPU required)
+# TIER B — GPU Execution Guide (Kaggle T4)
 
 Everything that **cannot** be done inside a CPU-only sandbox is packaged here
-so a human, or a delegated coding agent, can execute it without context loss.
+so a human operator can execute it without context loss.
 
 ## What Tier B is
 

@@ -1,4 +1,10 @@
-# ORACLE
+# ORACLE (HeartOracle)
+
+[![license](https://img.shields.io/badge/license-MIT-informational)](LICENSE)
+![cpu](https://img.shields.io/badge/hardware-CPU--only-success)
+![cloud](https://img.shields.io/badge/cloud-zero%20egress-success)
+![use](https://img.shields.io/badge/use-research%20only-orange)
+
 
 **Local-first, CPU-only cardiac imaging analysis pipeline with fully-cited clinical report synthesis.**
 
@@ -19,8 +25,6 @@ G5-grounded cited reports), modality-adapter roadmap, **Compliance Center**
 - App source: [`platform/`](platform/) — run `docker compose up` (dashboard :3000, oracle :3030)
 - Documentation: [`docs/`](docs/) — regulatory-by-design evidence base
 - Governance: `docs/governance/AI-GOVERNANCE.md` — ORACLE advises, physicians decide
-
----
 
 ---
 
